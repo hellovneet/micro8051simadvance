@@ -392,7 +392,7 @@ export const IntermediateView: React.FC<IntermediateViewProps> = ({
         />
         <div className="flex items-center gap-4">
           <span className="text-[#a8a29e] hidden md:inline font-bold">
-            © 2026 Vineet Sharma , Chaman Vashishth
+            © 2026 Vineet Sharma
           </span>
           <button
             onClick={() => setShowConsoleDrawer(!showConsoleDrawer)}
