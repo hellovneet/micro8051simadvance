@@ -1045,7 +1045,7 @@ END`}
             <span>Interactive 8051 Study Module</span>
           </div>
           <div className="font-bold text-[#ded7cd]">
-            © 2026 Vineet Sharma , Chaman Vashishth
+            © 2026 Vineet Sharma
           </div>
         </footer>
       </div>
