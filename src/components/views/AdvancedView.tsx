@@ -455,7 +455,7 @@ export const AdvancedView: React.FC<AdvancedViewProps> = ({
             PRO STUDIO · 64KB MEMORY MAP
           </span>
           <span className="text-[#cbd5e1] font-bold">
-            © 2026 Vineet Sharma , Chaman Vashishth
+            © 2026 Vineet Sharma
           </span>
           <button
             onClick={() => setShowConsoleDrawer(!showConsoleDrawer)}
