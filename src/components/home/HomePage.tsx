@@ -433,7 +433,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
 
           <div className="font-bold text-[#ded7cd] text-center sm:text-right tracking-wide">
-            © 2026 Vineet Sharma , Chaman Vashishth
+            © 2026 Vineet Sharma
           </div>
         </div>
       </footer>
